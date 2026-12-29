@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <color name="shade_panel_fg">#00000000</color>
+    <color name="shade_panel_bg">#00000000</color>
+    <color name="shade_panel_scrim">#66000000</color>
+    <color name="customColorSurfaceEffect0">#66000000</color>
+    <color name="customColorSurfaceEffect1">#730f0f0f</color>
+    <color name="customColorSurfaceEffect2">#2effffff</color>
+</resources>

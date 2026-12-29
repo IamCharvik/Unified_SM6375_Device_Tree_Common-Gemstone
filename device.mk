@@ -217,6 +217,12 @@ PRODUCT_PACKAGES += \
     Launcher3QuickStepOverlayCOMMON \
     LineageSettingsProviderOverlayCOMMON \
     SettingsOverlayCOMMON \
+    ShadeThemeCrystalOverlay \
+    ShadeThemeGlassOverlay \
+    ShadeThemeLiquidOverlay \
+    ShadeThemeMilkOverlay \
+    ShadeThemeSmokedOverlay \
+    ShadeThemeStockOverlay \
     TelephonyOverlayCOMMON
 
 PRODUCT_PACKAGES += \
