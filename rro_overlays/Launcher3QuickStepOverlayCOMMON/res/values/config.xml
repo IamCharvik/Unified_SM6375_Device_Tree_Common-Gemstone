@@ -5,6 +5,7 @@
 -->
 <resources>
     <integer name="max_depth_blur_radius">11</integer>
-
-    <dimen name="max_depth_blur_radius_enhanced">15dp</dimen>
+    <bool name="reduce_workspace_blur_usage">true</bool>
+    <dimen name="max_depth_blur_radius_enhanced">0dp</dimen>
+    <dimen name="folder_blur_radius">0dp</dimen>
 </resources>
